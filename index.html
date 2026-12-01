@@ -104,6 +104,12 @@
       background-clip:text;
       color:transparent;
     }
+    /* Dark Reader can remove the gradient behind transparent text. */
+    html[data-darkreader-scheme="dark"] .hero h1 .accent{
+      background:none !important;
+      color:var(--darkreader-neutral-text, #F3F1F8) !important;
+      -webkit-text-fill-color:currentColor !important;
+    }
     .hero p.tagline{
       font-size:17px;
       color:var(--text-soft);
@@ -632,8 +638,13 @@
       <div class="exp-context">Applications Platform team, powering Rapido Passenger, Rapido Captain, Hopr and Ownly across 150+ cities and roughly 6.5M ride requests a day.</div>
       <ul class="exp-bullets">
         <li>Built and delivered an end-to-end MQTT communication SDK in Kotlin Multiplatform, powering real-time campaign delivery, passenger–captain ride mapping, and in-app notifications.</li>
-        <li>Developed and maintained multiple shared KMP SDKs powering core capabilities across Rapido's product ecosystem, used consistently by both customer- and captain-facing apps.</li>
+        <li>Developed and maintained multiple shared KMP SDKs powering core capabilities across Rapido's product ecosystem, enabling consistent functionality across customer- and captain-facing apps used by millions of people every day.</li>
         <li>Diagnosed and resolved high-impact defects in the Chat, Live Notification and Location Tracking SDKs, improving stability across every app they ship in.</li>
+        <li>Authored AI contribution guidelines and architectural rules for the entire Platform SDKs project, automating AI-assisted development workflows and driving team-wide adoption while keeping generated code aligned with SDK architecture.</li>
+        <li>Built a Third-Party Communication SDK from the ground up for OEM partners such as OPPO and OnePlus, establishing a reusable integration channel for Rapido's partner ecosystem.</li>
+        <li>Drove end-to-end client integration and adoption of my SDKs, integrating new use cases and proactively monitoring crashes and ANRs to keep SDKs stable for millions of daily users.</li>
+        <li>Wrote Maestro automation tests covering every SDK usage across all client apps, catching integration regressions before release and reducing manual QA effort.</li>
+        <li>Created GitHub Actions workflows to automate repetitive CI steps and deployments, plus AI skills to streamline daily development, reducing manual effort and speeding up delivery for the SDK team.</li>
       </ul>
 
       <div class="graph-box">
